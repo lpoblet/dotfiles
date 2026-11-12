@@ -30,3 +30,5 @@ Thumbs.db
 *.local.conf
 *local.toml
 *.gitconfig.local
+local.ghostty
+lazy-lock.json

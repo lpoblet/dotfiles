@@ -11,6 +11,7 @@ if ! [[ "$PATH" =~ "$HOME/.local/bin:$HOME/bin:" ]]; then
     PATH="$HOME/scripts:$HOME/scripts:$PATH"
 fi
 export PATH
+
 export EDITOR=vim
 export VISUAL=vim
 

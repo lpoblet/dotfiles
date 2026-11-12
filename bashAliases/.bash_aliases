@@ -58,8 +58,8 @@ alias gl='git log --oneline --graph --decorate --all'
 alias lg='lazygit'
 
 # python3
-alias python='python3'
-alias pip='pip3'
+#alias python='python3'
+#alias pip='pip3'
 
 # cmatrix
 alias cm='cmatrix -s'
