@@ -31,4 +31,4 @@ Thumbs.db
 *local.toml
 *.gitconfig.local
 local.ghostty
-lazy-lock.json
+*-lock.json
